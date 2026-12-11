@@ -1,4 +1,4 @@
-# cc-haha
+# Claude Code 桌面端 + 手机端 · cc-haha
 
 <p align="center">
   <img src="docs/images/readme/cover-zh.webp" alt="cc-haha — Claude Code 桌面端 + 手机端" width="960">
